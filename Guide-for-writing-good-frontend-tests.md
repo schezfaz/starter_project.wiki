@@ -1,1 +1,1 @@
-# Welcome to the starter_project wiki!
+A well written front-end test is one that is _comprehensive_, _logic-free_ and _independent of other tests in the suite_. This guide covers the norms, conventions and best-practises incorporated while designing unit tests for front-end testing. 
