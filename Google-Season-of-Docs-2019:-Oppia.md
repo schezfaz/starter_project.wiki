@@ -7,4 +7,4 @@ The content for this guide is heavily inspired from the exisiting documentation 
 
 The content of the guide is based purely on ground research, experience and my understanding of the norms and conventions followed within the Oppia community with regards to testing. If any information contained in this wiki is incorrect, I would highly appreciate feedback and criticism regarding the same. 
 
-Thanks and happy reading!
+Thankyou!
