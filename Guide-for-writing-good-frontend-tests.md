@@ -21,7 +21,9 @@ For example, `UserInfoObjectFactory.ts` is the component we are designing tests 
 The corresponding spec file for each component is located in the same directory as the component itself. For example, both `UserInfoObjectFactory.ts` and `UserInfoObjectFactorySpec.ts` are located in the same directory, `user`.
 
 ## General Scheme
-All tests follow a generalised design scheme for organising code called, **AAA**. This stands for 'Arrange', 'Act', and 'Assertion.'  We will see this format via the means of an example. Consider the following spec file, [UserInfoObjectFactorySpec.ts](https://github.com/oppia/oppia/blob/develop/core/templates/dev/head/domain/user/UserInfoObjectFactorySpec.ts). This spec file tests whether the corresponding user component creates the correct user-info component or not. 
+All tests follow a generalised design scheme for organising code called, **AAA**. This stands for 'Arrange', 'Act', and 'Assertion.'   
+
+ We will see this format via the means of an example. Consider the following spec file, [UserInfoObjectFactorySpec.ts](https://github.com/oppia/oppia/blob/develop/core/templates/dev/head/domain/user/UserInfoObjectFactorySpec.ts). This spec file tests whether the corresponding user component creates the correct user-info component or not. 
 
 * **Arrange:** The inputs required for the test are set up. We initialise the component under test as follows: 
 
