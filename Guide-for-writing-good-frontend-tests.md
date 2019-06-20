@@ -65,7 +65,7 @@ High quality front-end tests abide by certain protocols and principles, such tha
 
    Having a set up and a tear down is healthy practise. A set up using the `beforeEach()` or `beforeAll()` functions before each test allows you to set up the required criteria for that particular test. The `afterEach()` and `afterAll()` functions ensure appropriate clean up after the test has been executed, removing any scope of impact on other tests in the same suite.  
    
-  Set up and tear down methods are also useful if functionalities and variables are going to be reused between tests. If there is a dependency between modules, it is recommended to mock the dependency.  
+   Set up and tear down methods are also useful if functionalities and variables are going to be reused between tests. If there is a dependency between modules, it is recommended to mock the dependency.  
 
 3. All tests within the suite should be unique, each testing an atomic behaviour of the component. If the expected behaviour of the component is not atomic, break it down into multiple execution paths and build atomic tests around them. 
 
