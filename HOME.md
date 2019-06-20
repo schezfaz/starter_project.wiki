@@ -5,6 +5,6 @@ The content for this guide is heavily inspired from the exisiting documentation 
 * https://github.com/oppia/oppia/wiki/Writing-backend-tests
 * https://github.com/oppia/oppia/wiki/Running-Tests
 
-The content of the guide is based purely on ground research, experience and my understanding of the norms and conventions followed within the Oppia community with regards to testing. If any information contained in this wiki is incorrect, I would highly appreciate feedback and criticism regarding the same. 
+The content of the guide is based purely on ground research, experience and my understanding of the norms and conventions followed within the Oppia community with regard to testing. If any information contained in this wiki is incorrect, I would highly appreciate feedback and criticism regarding the same. 
 
 Thankyou!
