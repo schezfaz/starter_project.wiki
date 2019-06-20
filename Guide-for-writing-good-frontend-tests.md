@@ -69,7 +69,7 @@ High quality front-end tests abide by certain protocols and principles, such tha
 
 3. All tests within the suite should be unique, each testing an atomic behaviour of the component. If the expected behaviour of the component is not atomic, break it down into multiple execution paths and build atomic tests around them. 
 
-   Each test should be highly granular and specific, testing only one outcome at a time. This helps ensure that the test itself is `logic free`. 
+   Each test should be highly granular and specific, testing only one outcome at a time. This helps ensure that the test itself is _logic free_.
 
 4. Good tests minimise external and environmental effects on the results. The test should be able to produce the same results regardless of conditions like _time_, _device OS_ and _network status_. The test should be reproducible, independent of running order as well.
 
