@@ -5,7 +5,7 @@ _NB: Oppia employs the [Jasmine](https://jasmine.github.io/) framework for writi
 # Purpose of writing unit-tests
 Before writing any piece of test code, the context of the system or component that you are testing must be clear. You should have a fair idea on what the test is trying to achieve. We write tests in order to check if the code works as intended, but more importantly, we write tests to check for errors. 
 
-Good tests depend upon good code. If you are designing a test while simulataneously developing a component, ensure that the component is refactored and testable. However, if you are writing a test for an already developed component, it is important to first understand the complete context and ideal functionality of that component. 
+Good tests depend upon good code. If you are designing a test while simultaneously developing a component, ensure that the component is refactored and testable. However, if you are writing a test for an already developed component, it is important to first understand the complete context and ideal functionality of that component. 
 
 Ensure that you have the correct environment set up, before proceeding to design tests.
 
