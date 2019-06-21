@@ -1,1 +1,1 @@
-->[Google Season of Docs 2019](https://github.com/oppia/oppia/wiki/Season-of-Docs-2019)<-
+[Google Season of Docs 2019](https://github.com/oppia/oppia/wiki/Season-of-Docs-2019)
