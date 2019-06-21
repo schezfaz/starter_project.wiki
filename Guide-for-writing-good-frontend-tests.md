@@ -81,7 +81,7 @@ High quality front-end tests abide by certain protocols and principles, such tha
 There are multiple reasons why your test may fail. Such as,
 * The correct scenario and context of the component was not clear while designing the test. The component under test is expected to behave in a particular way, however the test designed for it is testing its behaviour in a different context, one in which it is not expected to deliver results. Thus it is important to first fully understand what the component is supposed to do.
 
-* Environment issues may be interferring with the normal running of the test suite. Here is it important to ensure the correct testing environment, along with its dependencies has been set-up prior to testing.
+* Environment issues may be interfering with the normal running of the test suite. Here it is important to ensure the correct testing environment, along with its dependencies has been set-up prior to testing.
 
 * There is a bug in the code, i.e., the component is not functioning as intended and needs to be worked upon.
 
