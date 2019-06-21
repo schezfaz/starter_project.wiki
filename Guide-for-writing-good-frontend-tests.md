@@ -18,7 +18,9 @@ Each test corresponds to a front-end component. The corresponding test file for 
 For example, _UserInfoObjectFactory.ts_ is the component we are designing tests for. The corresponding test file name would be _UserInfoObjectFactorySpec.ts_.
 
 ## Location
-The corresponding spec file for each component is located in the same directory as the component itself. For example, both _UserInfoObjectFactory.ts_ and _UserInfoObjectFactorySpec.ts_ are located in the same directory, _user_.
+The corresponding spec file for each component is located in the same directory as the component itself. That is, you should write the test in the same _pull request (PR)_ in which you have introduced a new functionality, such that there is 100% code coverage.
+
+For example, both _UserInfoObjectFactory.ts_ and _UserInfoObjectFactorySpec.ts_ are located in the same directory, _user_. 
 
 ## General scheme
 All tests follow a generalised design scheme for organising code called, **AAA**. This stands for 'Arrange', 'Act', and 'Assertion.'   
@@ -43,16 +45,26 @@ All tests follow a generalised design scheme for organising code called, **AAA**
 ## Test suite
 The name of the test suite should directly correspond to the component that is being tested.  Oppia follows a convention of including spaces in the name of the test suite, as opposed to camelCase, which is followed across all spec.ts files.
 
-For example, the spec file, _UserInfoObjectFactorySpec.ts_ tests the functionality of the _UserInfoObjectFactory_ component. Thus, the test suite corresponding to this component is called `User Info Factory`.
+For example, the spec file, _UserInfoObjectFactorySpec.ts_ tests the functionality of the _UserInfoObjectFactory_ component. Thus, the test suite corresponding to this component is called `User info factory`.
 
 ## Specs
 The number of tests within a particular test suite correlate directly to the number of execution paths. 
   
 Each test name should correspond to the particular execution path that is being tested. That is, the name of each test should be based on a particular expected behaviour of the component. 
 
-For example, there are two execution paths being tested in the _UserInfoObjectFactorySpec.ts_ file, each pertaining to a specific unique behaviour of the component under test. These unique specs test two unique behaviours of the component, which are: whether the _correct UserInfo object is created from the backend dict_ and whether the _correct default UserInfo object is created_, respectively.
+_NB: All test names beging with _'should'_ followed by the execution path that they are testing._
+
+For example, there are two execution paths being tested in the _UserInfoObjectFactorySpec.ts_ file, each pertaining to a specific unique behaviour of the component under test. These unique specs test two unique behaviours of the component, which are named as follows: _should create correct UserInfo obeject from backend dict_ and _should create correct default UserInfo object_, respectively. 
+
+While naming the test suite in the describe block and naming the individual tests, it is important to keep in mind that when the _describe_ block and _it_ block are read in succession, a complete sentence should be formed. 
+
+For example, in the _UserInfoObjectFactorySpec.ts_ file, the _describe_ block is named _'User info factory'_. It contains two _it_ blocks, _should create correct UserInfo obeject from backend dict_ and _should create correct default UserInfo object_, respectively. While reading test suite along with its respective tests, the following are the result: _"User info factory should create UserInfo object from backend dict"_ and "User info factory should create correct default UserInfo object."_
 
 > Tests in Oppia are not written with arrow functions. In fact, they are to be written using normal JavaScript functions.
+
+# How to write a test a method involving async or backend API calls
+(work in progress)
+
 
 # Writing good front-end tests
 High quality front-end tests abide by certain protocols and principles, such that they yield fast and effective results. The key points for designing good front-end tests are listed here:
@@ -76,6 +88,7 @@ High quality front-end tests abide by certain protocols and principles, such tha
 5. Good tests are comprehensive. They are written with intent, having the correct interface and context of the component in mind. A good test should be designed such that the elements can be directly manipulated using mock objects and external tools. 
 
 6. Appropriate _SUCCESS_ and _FAILURE_ messages are characteristic of high quality tests. Upon failure, the error message should be detailed in a way that it tells us what went wrong. Also, whenever errors that are raised depend on a specific variable, it is important to use _regex_ so that the test does not break.
+
 
 # Upon failure of tests
 There are multiple reasons why your test may fail. Such as,
