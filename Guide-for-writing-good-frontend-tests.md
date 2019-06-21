@@ -60,7 +60,7 @@ For example, there are two execution paths being tested in the _UserInfoObjectFa
 
 While naming the test suite in the describe block and naming the individual tests, it is important to keep in mind that when the _describe_ block and _it_ block are read in succession, a complete sentence should be formed. 
 
-For example, in the _UserInfoObjectFactorySpec.ts_ file, the _describe_ block is named _'User info factory'_. It contains two _it_ blocks, _should create correct UserInfo object from backend dict_ and _should create correct default UserInfo object_, respectively. While reading test suite along with its respective tests, the following are the result: _"User info factory should create UserInfo object from backend dict"_ and "User info factory should create correct default UserInfo object."
+For example, in the _UserInfoObjectFactorySpec.ts_ file, the _describe_ block is named _'User info factory'_. It contains two _it_ blocks, _should create correct UserInfo object from backend dict_ and _should create correct default UserInfo object_, respectively. While reading test suite along with its respective tests, the following are the results: _"User info factory should create UserInfo object from backend dict"_ and "User info factory should create correct default UserInfo object."
 
 > Tests in Oppia are not written with arrow functions. In fact, they are to be written using normal JavaScript functions.
 
