@@ -1,1 +1,1 @@
-Google Season of Docs 2019
+<p align="center">Google Season of Docs 2019</p>
