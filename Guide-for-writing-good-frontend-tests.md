@@ -12,7 +12,7 @@ Ensure that you have the correct environment set up, before proceeding to design
 # Designing a test
 Throughout the Oppia codebase, certain conventions are followed to ensure consistency and clarity. Following are the standards for designing a test:
 
-## Naming
+## Naming the spec file
 Each test corresponds to a front-end component. The corresponding test file for each component is named by appending the word "Spec" to the component file name, using camelCase.
 
 For example, _UserInfoObjectFactory.ts_ is the component we are designing tests for. The corresponding test file name would be _UserInfoObjectFactorySpec.ts_.
