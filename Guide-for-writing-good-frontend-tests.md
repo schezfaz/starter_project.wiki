@@ -18,9 +18,11 @@ Each test corresponds to a front-end component. The corresponding test file for 
 For example, _UserInfoObjectFactory.ts_ is the component we are designing tests for. The corresponding test file name would be _UserInfoObjectFactorySpec.ts_.
 
 ## Location
-The corresponding spec file for each component is located in the same directory as the component itself. That is, you should write the test in the same _pull request (PR)_ in which you have introduced a new functionality, such that there is 100% code coverage.
+The corresponding spec file for each component is located in the same directory as the component itself. For example, both _UserInfoObjectFactory.ts_ and _UserInfoObjectFactorySpec.ts_ are located in the same directory, _user_. 
 
-For example, both _UserInfoObjectFactory.ts_ and _UserInfoObjectFactorySpec.ts_ are located in the same directory, _user_. 
+This implies that you should write the test in the same _pull request (PR)_ in which you have introduced a new functionality, such that there is 100% code coverage.
+
+To test code coverage, Oppia works with a coverage tool that displays what fraction of the front-end code is currently covered by unit tests. After running the tests you can view the results at  `../karma_coverage_reports/[your chrome version]/index.html` and clicking through will show exactly which parts of the code are still in need of tests.
 
 ## General scheme
 All tests follow a generalised design scheme for organising code called, **AAA**. This stands for 'Arrange', 'Act', and 'Assertion.'   
